@@ -11,7 +11,7 @@ export default function Home() {
             <div className="relative z-10">
               <div>
                 <h1 className="text-2xl lg:text-4xl font-semibold text-slate-800 mb-2 tracking-tight">
-                  THEOMETRICS ΑΝΑΛΗΨΗ 
+                  THEOMETRICS TRIZONIA 
                 </h1>
                 <h2 className="text-lg lg:text-xl text-blue-700 font-medium mb-3">
                   ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.
@@ -43,7 +43,7 @@ export default function Home() {
                     </svg>
                     <div>
                       <p className="font-medium text-gray-800">Διεύθυνση:</p>
-                      <p className="text-gray-600">ΑΝΑΛΗΨΗ ΘΕΡΜΟΥ ΤΚ 30008</p>
+                      <p className="text-gray-600">ΤΡΙΖΟΝΙΑ ΦΩΚΙΔΟΣ ΤΚ 33058</p>
                     </div>
                   </div>
 
@@ -59,10 +59,10 @@ export default function Home() {
                     <div>
                       <p className="font-medium text-gray-800">Email:</p>
                       <a
-                        href="mailto:theomatrics.analipsi@gmail.com"
+                        href="mailto:theomatrics.trizonia@gmail.com"
                         className="text-blue-600 hover:text-blue-800"
                       >
-                        theomatrics.analipsi@gmail.com
+                        theomatrics.trizonia@gmail.com
                       </a>
                     </div>
                   </div>
@@ -78,7 +78,7 @@ export default function Home() {
                   <div className="bg-gray-50 p-4 rounded-lg">
                     <p className="text-sm font-medium text-gray-600">ΑΦΜ</p>
                     <p className="text-lg font-semibold text-gray-800">
-                      803063307
+                      803035634
                     </p>
                   </div>
                   <div className="bg-gray-50 p-4 rounded-lg">
@@ -86,7 +86,7 @@ export default function Home() {
                       Αριθμός Γ.Ε.ΜΗ.
                     </p>
                     <p className="text-lg font-semibold text-gray-800">
-                      188502712000
+                      187909256000
                     </p>
                   </div>
                 </div>
@@ -106,16 +106,14 @@ export default function Home() {
                       fill="currentColor"
                       viewBox="0 0 20 20"
                     >
-                      <path d="M8 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM15 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
-                      <path d="M3 4a1 1 0 00-1 1v10a1 1 0 001 1h1.05a2.5 2.5 0 014.9 0H10a1 1 0 001-1V5a1 1 0 00-1-1H3zM14 7a1 1 0 00-1 1v6.05A2.5 2.5 0 0115.95 16H17a1 1 0 001-1V8a1 1 0 00-1-1h-3z" />
+                      <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                     <h3 className="font-semibold text-blue-800">
-                      Ενοικίαση Οχημάτων
+                      Έρευνα & Βιοτεχνολογία
                     </h3>
                   </div>
                   <p className="text-gray-700 text-sm">
-                    Υπηρεσίες ενοικίασης και χρηματοδοτικής μίσθωσης αυτοκινήτων
-                    και ελαφρών μηχανοκίνητων οχημάτων
+                    Υπηρεσίες έρευνας και πειραματικής ανάπτυξης στη βιοτεχνολογία για την υγεία, το περιβάλλον, τη γεωργία και άλλες εφαρμογές
                   </p>
                 </div>
 
@@ -128,11 +126,10 @@ export default function Home() {
                     >
                       <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
                     </svg>
-                    <h3 className="font-semibold text-green-800">Ξενοδοχεία</h3>
+                    <h3 className="font-semibold text-green-800">Ξενοδοχεία & Καταλύματα</h3>
                   </div>
                   <p className="text-gray-700 text-sm">
-                    Ξενοδοχεία και παρόμοια καταλύματα για άνετη διαμονή των
-                    πελατών μας
+                    Ξενοδοχεία και παρόμοια καταλύματα για άνετη και ποιοτική διαμονή
                   </p>
                 </div>
 
@@ -154,8 +151,7 @@ export default function Home() {
                     </h3>
                   </div>
                   <p className="text-gray-700 text-sm">
-                    Διάφορες τουριστικές υπηρεσίες για την καλύτερη εμπειρία των
-                    επισκεπτών
+                    Διάφορες τουριστικές υπηρεσίες για την καλύτερη εμπειρία των επισκεπτών
                   </p>
                 </div>
               </div>
@@ -165,7 +161,7 @@ export default function Home() {
           {/* Footer */}
           <div className="bg-gray-50 px-8 lg:px-16 py-4 text-center text-gray-600">
             <p className="text-sm">
-              © {new Date().getFullYear()} THEOMETRICS ΑΝΑΛΗΨΗ ΜΟΝΟΠΡΟΣΩΠΗ
+              © {new Date().getFullYear()} THEOMETRICS TRIZONIA ΜΟΝΟΠΡΟΣΩΠΗ
               Ι.Κ.Ε. - Όλα τα δικαιώματα κατοχυρωμένα
             </p>
           </div>
